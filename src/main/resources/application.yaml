@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/test?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: Aatrox777
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# JWT 自定义配置
+security:
+  jwt:
+    secret: server9-jwt-secret-key-for-spring-security-2026
+    expiration-millis: 7200000  # 2小时过期
